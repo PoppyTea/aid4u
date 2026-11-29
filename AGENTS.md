@@ -80,9 +80,6 @@ Cztery śledzone katalogi są poza kaskadą i nie mają własnego `AGENTS.md`:
   Jeśli komentarze wskazują konkretny model jako opłacalny albo któryś odradzają, zastosuj
   się do tego zamiast startować z domyślnego szczebla; to empiria opłacona cudzymi tokenami.
   Do normalnej eskalacji wracasz dopiero, gdy rekomendacja zawiedzie.
-- **Subagenci / równoległość:** jeśli zadanie jest na tyle proste, że masz pewność iż
-  poradzi sobie Haiku 4.5 — zaproponuj zlecenie albo sam wyślij subagenta. Rozważ pracę nad
-  kilkoma zadaniami równolegle, jeśli to przyspieszy dojście do 20 flag.
 - **Observability:** `setup_observability()` musi być zawsze w pierwszej linii skryptu
 - **Nazewnictwo plików:** `strategy/naming-conventions.md` — czytaj przed tworzeniem nowych plików
 
